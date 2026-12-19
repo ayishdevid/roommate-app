@@ -1,0 +1,108 @@
+/* ===== צבעים ===== */
+:root {
+  --forest: #1b4332;   /* ירוק יער כהה */
+  --leaf: #2d6a4f;     /* ירוק עלה */
+  --mint: #74c69d;     /* ירוק בהיר */
+  --lake: #4a90a4;     /* כחול אגם */
+  --cream: #f1faee;    /* לבן חם */
+}
+
+/* ===== מדבקה שמסתירה ===== */
+.hidden {
+  display: none;
+}
+
+/* ===== בסיס ===== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--forest);
+  color: var(--cream);
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* ===== סרגל עליון ===== */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 32px;
+  background: var(--forest);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: var(--mint);
+}
+
+.nav-links button {
+  background: transparent;
+  color: var(--cream);
+  border: 2px solid var(--leaf);
+  padding: 8px 18px;
+  margin-right: 8px;
+  border-radius: 20px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.nav-links button:hover {
+  background: var(--leaf);
+  border-color: var(--mint);
+}
+
+/* ===== תמונה גדולה ===== */
+.hero {
+  height: calc(100vh - 70px);
+  background-image:
+    linear-gradient(rgba(27, 67, 50, 0.55), rgba(74, 144, 164, 0.35)),
+    url("cabin.jpg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 56px;
+  margin: 0 0 12px;
+  text-shadow: 0 3px 12px rgba(0, 0, 0, 0.6);
+}
+
+.hero p {
+  font-size: 22px;
+  margin: 0 0 28px;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
+}
+
+.cta {
+  background: var(--mint);
+  color: var(--forest);
+  border: none;
+  padding: 14px 40px;
+  border-radius: 30px;
+  font-size: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.cta:hover {
+  background: var(--lake);
+  color: var(--cream);
+  transform: scale(1.05);
+}
+
+/* ===== שאר הדפים ===== */
+#rooms,
+#login {
+  padding: 40px 32px;
+}
